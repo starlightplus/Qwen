@@ -12,5 +12,12 @@ spring:
       host: 127.0.0.1
       port: 6379
       database: 0
+  ai:
+    dashscope:
+      api-key: ${QWEN_API_KEY}
+security:
+  jwt:
+    secret: demo-jwt-secret-key-for-spring-security-2026
+    expiration-millis: 7200000
 
 debug: true

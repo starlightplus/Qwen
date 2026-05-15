@@ -1,7 +1,7 @@
 package com.stu.helloserver.controller;
 
 import com.baomidou.mybatisplus.core.metadata.IPage;
-import com.stu.helloserver.VO.UserDetailVO;
+import com.stu.helloserver.model.vo.UserDetailVO;
 import com.stu.helloserver.common.Result;
 import com.stu.helloserver.dto.UserDTO;
 import com.stu.helloserver.entity.User;   // 确保导入 User 实体

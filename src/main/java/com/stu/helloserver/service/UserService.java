@@ -5,7 +5,7 @@ import com.stu.helloserver.common.Result;
 import com.stu.helloserver.dto.UserDTO;
 import com.stu.helloserver.entity.User;
 import com.stu.helloserver.entity.UserInfo;
-import com.stu.helloserver.VO.UserDetailVO;
+import com.stu.helloserver.model.vo.UserDetailVO;
 
 public interface UserService {
     Result<String> register(UserDTO userDTO);

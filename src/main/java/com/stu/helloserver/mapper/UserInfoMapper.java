@@ -1,9 +1,8 @@
 package com.stu.helloserver.mapper;
 
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
-import com.stu.helloserver.entity.User;
 import com.stu.helloserver.entity.UserInfo;
-import com.stu.helloserver.VO.UserDetailVO;
+import com.stu.helloserver.model.vo.UserDetailVO;
 import org.apache.ibatis.annotations.Mapper;
 import org.apache.ibatis.annotations.Param;
 import org.apache.ibatis.annotations.Select;

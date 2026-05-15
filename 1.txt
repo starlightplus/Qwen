@@ -1,76 +1,184 @@
-[WARNING]  Parameter 'compilerVersion' (user property 'maven.compiler.compilerVersion') is deprecated: This parameter is no longer evaluated by the underlying compilers, instead the actual version of the javac binary is automatically retrieved.
-[INFO] Recompiling the module because of changed dependency.
-[INFO] Compiling 11 source files with javac [debug parameters release 17] to target\classes
-[INFO] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java: C:\Users\asus\IdeaProjects\helloserver\src\main\java\com\stu\helloserver\service\impl\UserServiceImpl.java使用了未经检查或不安全的操作。
-[INFO] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
-[INFO] -------------------------------------------------------------
-[ERROR] COMPILATION ERROR : 
-[INFO] -------------------------------------------------------------
-[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[24,46] 找不到符号
-  符号:   方法 getUsername()
-  位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
-[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[24,20] 方法引用无效
-  找不到符号
-    符号:   方法 getUsername()
-    位置: 类 com.stu.helloserver.entity.User
-[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[33,33] 找不到符号
-  符号:   方法 getUsername()
-  位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
-[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[34,33] 找不到符号
-  符号:   方法 getPassword()
-  位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
-[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[44,46] 找不到符号
-  符号:   方法 getUsername()
-  位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
-[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[44,20] 方法引用无效
-  找不到符号
-    符号:   方法 getUsername()
-    位置: 类 com.stu.helloserver.entity.User
-[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[51,18] 找不到符号
-  符号:   方法 getPassword()
-  位置: 类型为com.stu.helloserver.entity.User的变量 user
-[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[51,47] 找不到符号
-  符号:   方法 getPassword()
-  位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
-[INFO] 8 errors 
-[INFO] -------------------------------------------------------------
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  22.902 s
-[INFO] Finished at: 2026-03-26T18:06:59+08:00
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project helloserver: Compilation failure: Compilation failure: 
-[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[24,46] 找不到符号
-[ERROR]   符号:   方法 getUsername()
-[ERROR]   位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
-[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[24,20] 方法引用无效
-[ERROR]   找不到符号
-[ERROR]     符号:   方法 getUsername()
-[ERROR]     位置: 类 com.stu.helloserver.entity.User
-[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[33,33] 找不到符号
-[ERROR]   符号:   方法 getUsername()
-[ERROR]   位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
-[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[34,33] 找不到符号
-[ERROR]   符号:   方法 getPassword()
-[ERROR]   位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
-[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[44,46] 找不到符号
-[ERROR]   符号:   方法 getUsername()
-[ERROR]   位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
-[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[44,20] 方法引用无效
-[ERROR]   找不到符号
-[ERROR]     符号:   方法 getUsername()
-[ERROR]     位置: 类 com.stu.helloserver.entity.User
-[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[51,18] 找不到符号
-[ERROR]   符号:   方法 getPassword()
-[ERROR]   位置: 类型为com.stu.helloserver.entity.User的变量 user
-[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[51,47] 找不到符号
-[ERROR]   符号:   方法 getPassword()
-[ERROR]   位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+3.1 在 security 目录下新建 JwtUtil.java 工具类
+JwtUtil编写用于 JWT 的工具类，函数用于处理：
+生成 JWT
+解析 JWT
+校验 JWT 是否过期、是否属于当前用户
+java
+运行
+@Component
+public class JwtUtil {
+
+    @Value("${security.jwt.secret}")
+    private String secret;
+
+    @Value("${security.jwt.expiration-millis}")
+    private long expirationMillis;
+
+    /**
+     * 根据配置文件中的 secret 生成签名密钥
+     */
+    private SecretKey getSignKey() {
+        return Keys.hmacShaKeyFor(secret.getBytes(StandardCharsets.UTF_8));
+    }
+
+    /**
+     * 生成 JWT
+     */
+    public String generateToken(String username) {
+        Date now = new Date();
+        Date expireDate = new Date(now.getTime() + expirationMillis);
+
+        return Jwts.builder()
+                .subject(username)    // 主题：这里存用户名
+                .issuedAt(now)         // 签发时间
+                .expiration(expireDate)// 过期时间
+                .signWith(getSignKey())// 签名
+                .compact();
+    }
+
+    /**
+     * 解析全部 Claims
+     */
+    public Claims extractClaims(String token) {
+        return Jwts.parser()
+                .verifyWith(getSignKey())
+                .build()
+                .parseSignedClaims(token)
+                .getPayload();
+    }
+
+    /**
+     * 从token中获取用户名
+     */
+    public String extractUsername(String token) {
+        return extractClaims(token).getSubject();
+    }
+}
+3.2 在 security 文件夹下新建 JwtAuthenticationFilter.java
+JwtAuthenticationFilter是一个 JWT 认证过滤器，处理 “登录成功后，后续请求如何识别用户身份”，用于：
+从请求中取出 token
+调用JwtUtil
+把认证信息放入 Security 上下文
+JWT 认证过滤器流程如下：
+每次请求到来时，先检查请求头中是否携带 JWT
+如果携带了 Bearer Token，就解析并校验 JWT
+如果 JWT 合法，则将当前用户的认证信息放入SecurityContextHolder
+这样 Spring Security 就能识别当前请求已登录
+java
+运行
+@Component
+public class JwtAuthenticationFilter extends OncePerRequestFilter {
+
+    @Autowired
+    private JwtUtil jwtUtil;
+
+    @Autowired
+    private UserMapper userMapper;
+
+    @Override
+    protected void doFilterInternal(HttpServletRequest request,
+                                    HttpServletResponse response,
+                                    FilterChain filterChain) throws ServletException, IOException {
+        // 1. 读取请求头中的 Authorization
+        String authHeader = request.getHeader("Authorization");
+
+        // 2. 如果没有 Authorization，或者不是 Bearer 开头，直接放行给后续过滤器
+        if (authHeader == null || !authHeader.startsWith("Bearer ")) {
+            filterChain.doFilter(request, response);
+            return;
+        }
+
+        // 3. 截取真正的 JWT 字符串
+        String jwt = authHeader.substring(7);
+        String username;
+
+        try {
+            // 4. 从 JWT 中解析用户名
+            username = jwtUtil.extractUsername(jwt);
+        } catch (Exception e) {
+            // token 解析失败，直接继续后续过滤器
+            filterChain.doFilter(request, response);
+            return;
+        }
+
+        // 5. 如果解析到了用户名，并且当前还没有认证信息
+        if (username != null && SecurityContextHolder.getContext().getAuthentication() == null) {
+            // 根据用户名查询用户
+            User user = userMapper.selectByUsername(username);
+            if (user != null) {
+                UsernamePasswordAuthenticationToken authToken = new UsernamePasswordAuthenticationToken(
+                        user,
+                        null,
+                        AuthorityUtils.createAuthorityList(user.getRole())
+                );
+                authToken.setDetails(new WebAuthenticationDetailsSource().buildDetails(request));
+                SecurityContextHolder.getContext().setAuthentication(authToken);
+            }
+        }
+        filterChain.doFilter(request, response);
+    }
+}
+4. 修改业务逻辑
+4.1 修改 UserServiceImpl 的 login () 方法
+注入 jwtUtil
+java
+运行
+@Autowired
+private JwtUtil jwtUtil;
+将原先的代码
+java
+运行
+String token = "Bearer " + UUID.randomUUID().toString().replace("-", "");
+修改为如下，登录成功后调用 JwtUtil 工具类生成 jwt 令牌返回：
+java
+运行
+String jwt = jwtUtil.generateToken(userDTO.getUsername());
+return Result.success(jwt);
+4.2 修改 SecurityConfig
+SecurityConfig中添加注入JwtAuthenticationFilter，使得其加到用户名密码过滤器前。
+增加注入：
+java
+运行
+@Autowired
+private JwtAuthenticationFilter jwtAuthenticationFilter;
+并在securityFilterChain中添加：
+java
+运行
+.addFilterBefore(jwtAuthenticationFilter, UsernamePasswordAuthenticationFilter.class)
+最终结果示例如下：
+java
+运行
+http
+    .cors(Customizer.withDefaults())
+    .csrf(AbstractHttpConfigurer::disable)
+    .sessionManagement(session ->
+        session.sessionCreationPolicy(SessionCreationPolicy.STATELESS)
+    )
+    .authorizeHttpRequests(auth -> auth
+        .requestMatchers(HttpMethod.POST, "/api/users").permitAll()
+        .requestMatchers(HttpMethod.POST, "/api/users/login").permitAll()
+        .anyRequest().authenticated()
+    )
+    .addFilterBefore(jwtAuthenticationFilter, UsernamePasswordAuthenticationFilter.class)
+    .formLogin(AbstractHttpConfigurer::disable)
+    .httpBasic(AbstractHttpConfigurer::disable);
+附加题 1:SpringSecurity 与 JWT 验证
+1.1 验证登录接口获取 JWT
+1. 验证登录接口是否能够正常接收用户名和密码，并在登录成功后返回 JWT。通过POST http://localhost:8080/api/users/login，并传入对应格式的 json 用户名、密码。若登陆成功，应返回
+json
+{
+"code": 200,
+"data": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbmlzdHJhdG9yIiwiaX...",
+"msg": "操作成功"
+}
+1.2 携带 JWT 访问受保护接口
+验证 JWT 是否能作为登录凭证，访问需要认证的接口。
+方式一：标准做法（推荐使用 Postman 自带的 Auth 面板）
+在请求 URL 下方的选项卡中，点击Authorization。
+在 Type 下拉菜单中，选择Bearer Token。
+在右侧出现的 Token 输入框中，直接粘贴你刚才登录获取的 JWT 字符串。 注意：这里只需要粘贴eyJ...开头的密文，不要自己手敲Bearer，Postman 会自动帮你拼接好。
+方式二：硬核做法（手动设置 Header，更贴近底层原理）
+切换到 Headers 选项卡。
+在 Key 这一列输入：Authorization
+在 Value 这一列输入：Bearer 你的JWT字符串 (注意：Bearer 和后面的密文之间必须有一个空格！例如 Bearer eyJhbG...)。
+观察是否能够访问之前禁止的接口。

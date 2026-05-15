@@ -12,6 +12,6 @@ public class WebConfig implements WebMvcConfigurer {
     public void addInterceptors(InterceptorRegistry registry) {
         registry.addInterceptor(new AuthInterceptor())
                 .addPathPatterns("/**")  // 拦截所有请求
-                .excludePathPatterns("/api/users/login", "/api/users/register"); // 放行登录、注册
+                .excludePathPatterns("/api/users/login", "/api/users"); // 放行登录和注册
     }
 }
